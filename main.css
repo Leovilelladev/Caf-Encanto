@@ -1,0 +1,108 @@
+body{
+    font-family: Roboto, sans-serif;
+}
+
+.navbar {
+    background-color: #6F4E37;
+}
+
+#cabecalho .nav .nav-link.active {
+    background-color: #D6A76C;
+    color: #6F4E37;
+}
+
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+.cardapio-img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+#cabecalho .nav .nav-link,
+.navbar-brand,
+.navbar-brand:hover,
+.nav-cardapio .nav-link.active:hover {
+    color: #fff;
+}
+
+.navbar-toggler{
+    background-color: #D6A76C;
+}
+
+.section-title {
+    font-family: Pacifico, cursive;
+}
+
+.section-title span {
+    color: #6F4E37;
+}
+
+#sobre-o-restaurante, #cardapio {
+    background-color: #D6A76C;
+}
+
+#sobre-o-restaurante p {
+    max-width: 100%;
+    text-align: justify;
+}
+
+.text-colored {
+    color: #3E2F23;
+}
+
+.nav-cardapio .nav-link.active,
+#fale-conosco button{
+    background-color: #6F4E37;
+    color: #fff;
+}
+
+.nav-cardapio .nav-link:hover {
+    color: #A3B18A;
+}
+
+.social-links li{
+    list-style: none;
+    display: inline;
+}
+
+.social-links li a {
+    text-decoration: none;
+}
+
+.row {
+    display: flex;
+    align-items: stretch; 
+}
+
+.evento-card {
+    background-color:#D6A76C; 
+    border-radius: 8px;
+    padding: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.evento-card img {
+    height: 200px;        
+    object-fit: cover;    
+    border-radius: 8px;
+}
+
+#eventos .row > [class*='col-'] {
+    display: flex;
+}
+
+@media (max-width> 767px) {
+    .carousel-item img {
+        height: 280px;
+    }
+}
